@@ -1,5 +1,19 @@
 # Overview latency review evidence
 
+## Current rendering
+
+Continuous runs use plain lines, as on the IOPS and throughput charts. A round cap paints an isolated measurement even though the SVG subpath has zero length. There are no per-sample circles. Only synthetic data appears in this branch.
+
+| 258 samples with per-sample circles (previous) | Same 258 samples with a plain line (current) |
+| --- | --- |
+| ![](line-style/previous-dense.png) | ![](line-style/line-dense.png) |
+
+[Single sample](line-style/line-single.png) · [Gap and isolated write](line-style/line-gap.png) · [Input, paths and marker counts](line-style/line.json) · [Chromium assertions](line-style/browser.cjs) · [Pixel comparison](line-style/check_single.py)
+
+The dense read path retains all 258 vertices. Two interrupted runs produce two move commands. For the isolated sample, a second screenshot with only its stroke hidden differs within a 3 × 2 pixel rectangle containing the sample coordinate. To repeat, run the browser script from line-style with the output label ‘line’ against the current harness, then run check_single.py. For the earlier implementation use ‘previous’. The following section documents the intermediate implementation.
+
+## Initial sparse-data fix
+
 Browser captures for [ceph/ceph#75051](https://github.com/ceph/ceph/pull/75051). Inputs are synthetic. The harness boots the actual Angular PerformanceCardComponent, PerformanceCardService, AreaChartComponent and Carbon renderer, replacing the PrometheusService range-query response. UTC and the evaluation step of 14 seconds are fixed. The isolated card is displayed on a white surface.
 
 | Case | Before (e4d7134dbb9) | After (6d587e248ed) |

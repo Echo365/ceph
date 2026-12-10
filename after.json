@@ -1,0 +1,180 @@
+{
+  "single": {
+    "step": 14,
+    "response": {
+      "READLATENCY": [
+        [
+          1767268800,
+          "4"
+        ]
+      ],
+      "WRITELATENCY": [],
+      "READIOPS": [
+        [
+          1767268800,
+          "1"
+        ]
+      ],
+      "WRITEIOPS": [
+        [
+          1767268800,
+          "2"
+        ]
+      ],
+      "READCLIENTTHROUGHPUT": [
+        [
+          1767268800,
+          "128"
+        ]
+      ],
+      "WRITECLIENTTHROUGHPUT": [
+        [
+          1767268800,
+          "256"
+        ]
+      ]
+    },
+    "lines": [
+      {
+        "values": "4",
+        "d": "M260.578,21.725Z"
+      }
+    ],
+    "points": [
+      {
+        "class": "dot stroke-1-1-1 unfilled",
+        "label": "4",
+        "x": "260.578125",
+        "y": "21.725454503839675"
+      }
+    ]
+  },
+  "gap": {
+    "step": 14,
+    "response": {
+      "READLATENCY": [
+        [
+          1767268800,
+          "4"
+        ],
+        [
+          1767268814,
+          "6"
+        ],
+        [
+          1767268884,
+          "3"
+        ],
+        [
+          1767268898,
+          "5"
+        ]
+      ],
+      "WRITELATENCY": [
+        [
+          1767268842,
+          "2"
+        ]
+      ],
+      "READIOPS": [
+        [
+          1767268800,
+          "1"
+        ]
+      ],
+      "WRITEIOPS": [
+        [
+          1767268800,
+          "2"
+        ]
+      ],
+      "READCLIENTTHROUGHPUT": [
+        [
+          1767268800,
+          "128"
+        ]
+      ],
+      "WRITECLIENTTHROUGHPUT": [
+        [
+          1767268800,
+          "256"
+        ]
+      ]
+    },
+    "lines": [
+      {
+        "values": "4,6,,3,5",
+        "d": "M89.042,94.144L138.052,21.725M383.104,130.353L432.114,57.935"
+      },
+      {
+        "values": "2",
+        "d": "M236.073,166.562Z"
+      }
+    ],
+    "points": [
+      {
+        "class": "dot stroke-2-1-1 unfilled",
+        "label": "4",
+        "x": "89.042236328125",
+        "y": "94.14363618330522"
+      },
+      {
+        "class": "dot stroke-2-1-1 unfilled",
+        "label": "6",
+        "x": "138.052490234375",
+        "y": "21.725454503839646"
+      },
+      {
+        "class": "dot stroke-2-1-2 unfilled",
+        "label": "2",
+        "x": "236.072998046875",
+        "y": "166.5618178627708"
+      },
+      {
+        "class": "dot stroke-2-1-1 unfilled",
+        "label": "3",
+        "x": "383.103759765625",
+        "y": "130.352727023038"
+      },
+      {
+        "class": "dot stroke-2-1-1 unfilled",
+        "label": "5",
+        "x": "432.114013671875",
+        "y": "57.934545343572445"
+      }
+    ]
+  },
+  "empty": {
+    "step": 14,
+    "response": {
+      "READLATENCY": [],
+      "WRITELATENCY": [],
+      "READIOPS": [
+        [
+          1767268800,
+          "1"
+        ]
+      ],
+      "WRITEIOPS": [
+        [
+          1767268800,
+          "2"
+        ]
+      ],
+      "READCLIENTTHROUGHPUT": [
+        [
+          1767268800,
+          "128"
+        ]
+      ],
+      "WRITECLIENTTHROUGHPUT": [
+        [
+          1767268800,
+          "256"
+        ]
+      ]
+    },
+    "lines": [],
+    "points": []
+  }
+}

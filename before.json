@@ -1,0 +1,142 @@
+{
+  "single": {
+    "step": 14,
+    "response": {
+      "READLATENCY": [
+        [
+          1767268800,
+          "4"
+        ]
+      ],
+      "WRITELATENCY": [],
+      "READIOPS": [
+        [
+          1767268800,
+          "1"
+        ]
+      ],
+      "WRITEIOPS": [
+        [
+          1767268800,
+          "2"
+        ]
+      ],
+      "READCLIENTTHROUGHPUT": [
+        [
+          1767268800,
+          "128"
+        ]
+      ],
+      "WRITECLIENTTHROUGHPUT": [
+        [
+          1767268800,
+          "256"
+        ]
+      ]
+    },
+    "lines": [
+      {
+        "values": "4",
+        "d": "M260.578,21.725Z"
+      }
+    ],
+    "points": []
+  },
+  "gap": {
+    "step": 14,
+    "response": {
+      "READLATENCY": [
+        [
+          1767268800,
+          "4"
+        ],
+        [
+          1767268814,
+          "6"
+        ],
+        [
+          1767268884,
+          "3"
+        ],
+        [
+          1767268898,
+          "5"
+        ]
+      ],
+      "WRITELATENCY": [
+        [
+          1767268842,
+          "2"
+        ]
+      ],
+      "READIOPS": [
+        [
+          1767268800,
+          "1"
+        ]
+      ],
+      "WRITEIOPS": [
+        [
+          1767268800,
+          "2"
+        ]
+      ],
+      "READCLIENTTHROUGHPUT": [
+        [
+          1767268800,
+          "128"
+        ]
+      ],
+      "WRITECLIENTTHROUGHPUT": [
+        [
+          1767268800,
+          "256"
+        ]
+      ]
+    },
+    "lines": [
+      {
+        "values": "4,6,3,5",
+        "d": "M89.042,94.144L138.052,21.725L383.104,130.353L432.114,57.935"
+      },
+      {
+        "values": "2",
+        "d": "M236.073,166.562Z"
+      }
+    ],
+    "points": []
+  },
+  "empty": {
+    "step": 14,
+    "response": {
+      "READLATENCY": [],
+      "WRITELATENCY": [],
+      "READIOPS": [
+        [
+          1767268800,
+          "1"
+        ]
+      ],
+      "WRITEIOPS": [
+        [
+          1767268800,
+          "2"
+        ]
+      ],
+      "READCLIENTTHROUGHPUT": [
+        [
+          1767268800,
+          "128"
+        ]
+      ],
+      "WRITECLIENTTHROUGHPUT": [
+        [
+          1767268800,
+          "256"
+        ]
+      ]
+    },
+    "lines": [],
+    "points": []
+  }
+}
